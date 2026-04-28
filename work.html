@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Cutie 💖</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom, #ffc0cb, #ffe6f0);
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* floating hearts */
+.heart {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: rgba(255,255,255,0.6);
+    transform: rotate(45deg);
+    animation: float 6s linear infinite;
+}
+.heart::before, .heart::after {
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: rgba(255,255,255,0.6);
+    border-radius: 50%;
+}
+.heart::before { top: -7px; }
+.heart::after { left: -7px; }
+
+@keyframes float {
+    0% { transform: translateY(100vh) rotate(45deg); opacity:0; }
+    50% { opacity:1; }
+    100% { transform: translateY(-10vh) rotate(45deg); opacity:0; }
+}
+
+/* container */
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 30px 15px;
+}
+
+/* fade */
+.fade {
+    animation: fade 0.6s ease;
+}
+@keyframes fade {
+    from {opacity:0; transform:translateY(10px);}
+    to {opacity:1; transform:translateY(0);}
+}
+
+/* button */
+button {
+    padding: 12px 22px;
+    margin: 15px;
+    border: none;
+    border-radius: 25px;
+    background: #ff4da6;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* hidden */
+.hidden { display:none; }
+
+/* letter */
+.letter {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 20px 0;
+    text-align: left;
+    line-height: 1.8;
+    font-size: 14px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* shayari */
+.shayari {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* teddy */
+.teddy {
+    font-size: 140px;
+    margin-top: 30px;
+    animation: pop 1s ease;
+}
+@keyframes pop {
+    from {transform:scale(0);}
+    to {transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- STEP 1 -->
+<div id="step1" class="fade">
+    <h2>Abhi bhi naraaj ho? 😔</h2>
+    <button id="yesBtn">Yes</button>
+    <button onclick="next('step1','step2')">No</button>
+</div>
+
+<!-- STEP 2 -->
+<div id="step2" class="hidden fade">
+    <h2>Achha dil se bata de... naraaj hai meri jaan? 💔</h2>
+    <button onclick="next('step2','letterBox')">Yes</button>
+    <button onclick="next('step2','letterBox')">No</button>
+</div>
+
+<!-- LETTER (FULL SAME CONTENT) -->
+<div id="letterBox" class="hidden fade">
+    <div class="letter">
+My love 💖<br><br>
+
+Mala mahit aahe ki mi chuklo… kharach khup chuklo 😔<br>
+Kadhi kadhi tar asa watta ki mi nehemi chuktoch… aani tyacha mala kharach vait watta 💔<br><br>
+
+Pan ek gosht khari aahe — mi khup lucky aahe ki mala tu milali 🥺❤️<br>
+Ji mala pratyek situation madhe samjun ghete,<br>
+Jevha mi swatahla pan samjun gheu shakat nahi… tevha suddha tu majhya sobat ubhi rahte 🤍<br><br>
+
+Tu nehemi mala swatah peksha var thevte,<br>
+Majhya sathi itka sagla karte… je mi kadhi deserve pan karto ki nahi mahit nahi 🥺<br>
+Kiti vela majhya chuka maaf kelyas tu…<br>
+Aani kadhi kadhi ragvun mala sudharayla pan lavlas 😣❤️<br><br>
+
+Mala mahit aahe lok tula judge kart astil,<br>
+Ki tu majhya sobat ka aahes… 😞<br>
+Mi kuthe aani tu kuthe…<br>
+Tu ekdam apsara sarkhi sundar ✨ aani mi…asa ugly messy mulga<br>
+Pan tari pan nehemi mala choose kelyabaddal… kharach thank you ❤️<br><br>
+
+Mala mahit aahe tuzha mood off aahe 😔<br>
+Mhanun mi ajun jast junya goshti kadhun tyala ajun off nahi krnar…<br>
+Fakt itka lakshat thev —<br>
+Tu nehemi majhya sathi important hotis, aahes, aani rahshil 💖<br><br>
+
+Aani ya vela mi fakta bolnar nahi…<br>
+Mi kharach badlen… aani tu majhya pratyek action madhun te feel karshil 🫶<br>
+Mi majhe 100% efforts denar…<br>
+Fakta tujha hasna 😊<br>
+Tujha safe feel 🤍<br>
+Aani tujha prem ❤️<br>
+Punha ekda parat annaar… kasa hi karun 🥺✨<br><br>
+
+Once again… sorry majhi shreyaaa ❤️🥺
+    </div>
+
+    <button onclick="next('letterBox','poemBox')">Wanna read something special for you?</button>
+</div>
+
+<!-- SHAYARI -->
+<div id="poemBox" class="hidden fade">
+    <div class="shayari">
+Tujhya shivay jagnyacha vichar suddha adhura vatto,<br>
+Jashi chandrachya shivay raat hi apurni vatate… 🌙<br><br>
+
+Tu aslis ki sagla jag sundar vatata,<br>
+Tu naslis ki swatah pan parka vatata… 💔<br><br>
+
+Tujhya hasnyat majha shwas sapadto,<br>
+Tujhya dolyat majha vishwas disato… 🥺❤️<br><br>
+
+Prem mhanje kay asta te tujhyamule kalala,<br>
+Nahi tar mi fakt jagat hoto… pan tujhyamule jagayla laglo 💖✨<br><br>
+
+Tula gamavnyacha vichar hi sahavat nahi mala,<br>
+Karan tu fakt majhi nahi… tu majha sagla aahes bala ❤️
+    </div>
+
+    <button onclick="showTeddy()">Wanna see me without you?</button>
+</div>
+
+<!-- FINAL TEDDY -->
+<div id="finalBox" class="hidden fade">
+    <div class="teddy">🧸</div>
+    <h1>Sorry My Cutiepie ❤️</h1>
+</div>
+
+</div>
+
+<script>
+
+// floating hearts generator
+setInterval(()=>{
+    let h=document.createElement("div");
+    h.className="heart";
+    h.style.left=Math.random()*100+"%";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),6000);
+},400);
+
+// moving yes button
+const yesBtn=document.getElementById("yesBtn");
+yesBtn.onmouseover=()=>{
+    yesBtn.style.position="absolute";
+    yesBtn.style.top=Math.random()*80+"%";
+    yesBtn.style.left=Math.random()*80+"%";
+};
+
+// page switch
+function next(hide,show){
+    document.getElementById(hide).classList.add("hidden");
+    let el=document.getElementById(show);
+    el.classList.remove("hidden");
+    el.classList.add("fade");
+}
+
+// final teddy
+function showTeddy(){
+    next('poemBox','finalBox');
+}
+
+</script>
+
+</body>
+</html>
